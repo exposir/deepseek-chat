@@ -1,5 +1,7 @@
 # DeepSeek Chat
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 移动优先的 DeepSeek 聊天 PWA：流式问答 + 思维链 + 服务端联网搜索。
 
 **在线体验**: https://exposir.github.io/deepseek-chat/
